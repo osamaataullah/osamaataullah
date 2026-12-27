@@ -1,5 +1,7 @@
 # Hi, I'm Mohammad Osama Ataullah 👋
 
+![Profile Views](https://komarev.com/ghpvc/?username=osamaataullah&color=blue&style=flat-square)
+
 ### Software Engineer | Java & Python | SQL | Backend Systems | Data Engineering & Analytics
 
 I'm a software engineer with experience across **backend development, data engineering and analysis** in enterprise settings. I enjoy turning complex system data into actionable insights, improving application performance, and building dependable services and data workflows.
